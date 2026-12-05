@@ -33,6 +33,7 @@ Integrations with tools and services that live outside the framework.
 | Package | Integrates | Version |
 |---|---|---|
 | [RoadRunner Bridge](https://github.com/spiral/roadrunner-bridge) | [RoadRunner](https://roadrunner.dev): HTTP, Jobs, KV, gRPC, Centrifugo, Metrics, Logger, Lock | [![](https://img.shields.io/packagist/v/spiral/roadrunner-bridge.svg?style=flat-square&label=)](https://packagist.org/packages/spiral/roadrunner-bridge) |
+| [Rapira Bridge](https://github.com/spiral/rapira-bridge) | [Rapira](https://rapira.rs), the PHP application server written in Rust | [![](https://img.shields.io/packagist/v/spiral/rapira-bridge.svg?style=flat-square&label=)](https://packagist.org/packages/spiral/rapira-bridge) |
 | [Temporal Bridge](https://github.com/spiral/temporal-bridge) | [Temporal](https://temporal.io) workflows and activities | [![](https://img.shields.io/packagist/v/spiral/temporal-bridge.svg?style=flat-square&label=)](https://packagist.org/packages/spiral/temporal-bridge) |
 | [Cycle ORM Bridge](https://github.com/spiral/cycle-bridge) | [Cycle ORM](https://cycle-orm.dev), database layer and migrations | [![](https://img.shields.io/packagist/v/spiral/cycle-bridge.svg?style=flat-square&label=)](https://packagist.org/packages/spiral/cycle-bridge) |
 | [OpenTelemetry Bridge](https://github.com/spiral/otel-bridge) | [OpenTelemetry](https://opentelemetry.io) tracing | [![](https://img.shields.io/packagist/v/spiral/otel-bridge.svg?style=flat-square&label=)](https://packagist.org/packages/spiral/otel-bridge) |
