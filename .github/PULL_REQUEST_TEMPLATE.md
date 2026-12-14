@@ -1,13 +1,10 @@
-<!--- Note to EXTERNAL Contributors -->
-<!-- Thanks for opening a PR!
-If it is a significant code change, please **make sure there is an open issue** for this.
-We work best with you when we have accepted the idea first before you code. -->
-
-<!--- For ALL Contributors 👇 -->
+<!-- Thanks for opening a PR! -->
 
 ## What was changed
 
 <!-- Describe what has changed in this PR -->
+
+See commit history for details.
 
 ## Why?
 
@@ -15,9 +12,8 @@ We work best with you when we have accepted the idea first before you code. -->
 
 ## Checklist
 
-- Closes #
+- Closes #<!-- add issue number here -->
 - Tested
-    - [ ] Tested manually
-    - [ ] Unit tests added
-
-## Documentation <!--- Remove if not needed -->
+  - [ ] Tested manually
+  - [ ] Unit tests added
+- [ ] Documentation <!--- Remove if not needed -->
